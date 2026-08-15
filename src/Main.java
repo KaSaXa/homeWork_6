@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-
+// у меня проблемы с пул реквест
 //task 1
 
     for (int i = 1; i <= 10; i++){
